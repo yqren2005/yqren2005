@@ -4,7 +4,7 @@
 
 ### About Me
 - 🔭 Focused on **AI Networking**, **Reinforcement Learning**, **Computer Vision**, and **systems programming**
-- 💻 Active problem solver on [LeetCode](https://leetcode.com/u/certman/) (600+ problems solved across Python and C++)
+- 💻 Active problem solver on [LeetCode](https://leetcode.com/u/certman/) (400+ problems solved across Python and C++)
 - 📫 Reach me at: [yqren2005@gmail.com](mailto:yqren2005@gmail.com)
 - 🔗 Connect with me on [LinkedIn](https://www.linkedin.com/in/yuqingren/)
 
